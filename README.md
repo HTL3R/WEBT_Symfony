@@ -1,4 +1,4 @@
-# Symfony
+# Symfony 8.2
 
 A starting point for students who want to build **with the Symfony framework**.
 

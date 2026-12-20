@@ -6783,16 +6783,16 @@
         },
         {
             "name": "symfony/web-profiler-bundle",
-            "version": "v8.2.1",
+            "version": "v8.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/web-profiler-bundle.git",
-                "reference": "02b5c30555b5db71b1640064de40f39e6c498607"
+                "reference": "a1262cba6b5b9e3e3bb2662d8b318258cd0a181b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/web-profiler-bundle/zipball/02b5c30555b5db71b1640064de40f39e6c498607",
-                "reference": "02b5c30555b5db71b1640064de40f39e6c498607",
+                "url": "https://api.github.com/repos/symfony/web-profiler-bundle/zipball/a1262cba6b5b9e3e3bb2662d8b318258cd0a181b",
+                "reference": "a1262cba6b5b9e3e3bb2662d8b318258cd0a181b",
                 "shasum": ""
             },
             "require": {
@@ -6847,7 +6847,7 @@
                 "dev"
             ],
             "support": {
-                "source": "https://github.com/symfony/web-profiler-bundle/tree/v8.2.1"
+                "source": "https://github.com/symfony/web-profiler-bundle/tree/v8.2.2"
             },
             "funding": [
                 {
@@ -6867,8 +6867,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-07T18:36:22+00:00",
-            "published-time": "2026-12-10T12:18:42+00:00"
+            "time": "2026-12-16T07:52:44+00:00",
+            "published-time": "2026-12-16T08:38:49+00:00"
         }
     ],
     "aliases": [],

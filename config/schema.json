@@ -9327,6 +9327,49 @@
                     "property_metadata_existence_check": false,
                     "auto_mapping": []
                 }
+            },
+            "web_profiler": {
+                "$ref": "#/$defs/types/object_null_or_true",
+                "properties": {
+                    "toolbar": {
+                        "anyOf": [
+                            {
+                                "$ref": "#/$defs/types/object_null",
+                                "properties": {
+                                    "enabled": {
+                                        "$ref": "#/$defs/types/boolean",
+                                        "default": false
+                                    },
+                                    "ajax_replace": {
+                                        "$ref": "#/$defs/types/boolean",
+                                        "default": false,
+                                        "description": "Replace toolbar on AJAX requests"
+                                    }
+                                },
+                                "additionalProperties": false
+                            },
+                            {
+                                "type": [
+                                    "boolean"
+                                ]
+                            }
+                        ],
+                        "default": {
+                            "enabled": false,
+                            "ajax_replace": false
+                        },
+                        "description": "Profiler toolbar configuration"
+                    },
+                    "intercept_redirects": {
+                        "$ref": "#/$defs/types/boolean",
+                        "default": false
+                    },
+                    "excluded_ajax_paths": {
+                        "$ref": "#/$defs/types/scalar",
+                        "default": "^/((index|app(_[\\w]+)?)\\.php/)?_wdt"
+                    }
+                },
+                "additionalProperties": false
             }
         }
     },
@@ -9436,6 +9479,69 @@
                 },
                 "validation": {
                     "$ref": "#/$defs/nodes/validation"
+                },
+                "web_profiler": {
+                    "$ref": "#/$defs/nodes/web_profiler"
+                }
+            },
+            "additionalProperties": false
+        },
+        "when@test": {
+            "$ref": "#/$defs/types/object_null",
+            "properties": {
+                "cache": {
+                    "$ref": "#/$defs/nodes/cache"
+                },
+                "doctrine": {
+                    "$ref": "#/$defs/nodes/doctrine"
+                },
+                "doctrine_migrations": {
+                    "$ref": "#/$defs/nodes/doctrine_migrations"
+                },
+                "framework": {
+                    "$ref": "#/$defs/nodes/framework"
+                },
+                "imports": true,
+                "monolog": {
+                    "$ref": "#/$defs/nodes/monolog"
+                },
+                "nelmio_cors": {
+                    "$ref": "#/$defs/nodes/nelmio_cors"
+                },
+                "parameters": true,
+                "property_access": {
+                    "$ref": "#/$defs/nodes/property_access"
+                },
+                "property_info": {
+                    "$ref": "#/$defs/nodes/property_info"
+                },
+                "router": {
+                    "$ref": "#/$defs/nodes/router"
+                },
+                "security": {
+                    "$ref": "#/$defs/nodes/security"
+                },
+                "serializer": {
+                    "$ref": "#/$defs/nodes/serializer"
+                },
+                "services": true,
+                "translation": {
+                    "$ref": "#/$defs/nodes/translation"
+                },
+                "twig": {
+                    "$ref": "#/$defs/nodes/twig"
+                },
+                "twig_extra": {
+                    "$ref": "#/$defs/nodes/twig_extra"
+                },
+                "type_info": {
+                    "$ref": "#/$defs/nodes/type_info"
+                },
+                "validation": {
+                    "$ref": "#/$defs/nodes/validation"
+                },
+                "web_profiler": {
+                    "$ref": "#/$defs/nodes/web_profiler"
                 }
             },
             "additionalProperties": false

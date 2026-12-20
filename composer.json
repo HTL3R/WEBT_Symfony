@@ -9,28 +9,29 @@
         "php": ">=8.5.0",
         "ext-ctype": "*",
         "ext-iconv": "*",
-        "doctrine/dbal": "^4",
-        "doctrine/doctrine-bundle": "^3",
+        "doctrine/dbal": "^4.6",
+        "doctrine/doctrine-bundle": "^3.4.2",
         "doctrine/doctrine-migrations-bundle": "^3.5",
-        "doctrine/orm": "^3.5",
+        "doctrine/orm": "^3.8",
         "fakerphp/faker": "^1.24",
         "nelmio/cors-bundle": "^2.6",
-        "symfony/console": "8.1.*",
-        "symfony/dotenv": "8.1.*",
-        "symfony/flex": "^2",
-        "symfony/form": "8.1.*",
-        "symfony/framework-bundle": "8.1.*",
-        "symfony/runtime": "8.1.*",
-        "symfony/security-bundle": "8.1.*",
-        "symfony/security-csrf": "8.1.*",
-        "symfony/serializer": "8.1.*",
-        "symfony/translation": "8.1.*",
-        "symfony/twig-bundle": "8.1.*",
-        "symfony/validator": "8.1.*",
-        "symfony/yaml": "8.1.*",
-        "symfonycasts/verify-email-bundle": "^1",
-        "twig/extra-bundle": "^3.0",
-        "twig/twig": "^3.0"
+        "symfony/console": "8.2.*",
+        "symfony/dotenv": "8.2.*",
+        "symfony/flex": "^2.12",
+        "symfony/form": "8.2.*",
+        "symfony/framework-bundle": "8.2.*",
+        "symfony/monolog-bundle": "^4.1",
+        "symfony/runtime": "8.2.*",
+        "symfony/security-bundle": "8.2.*",
+        "symfony/security-csrf": "8.2.*",
+        "symfony/serializer": "8.2.*",
+        "symfony/translation": "8.2.*",
+        "symfony/twig-bundle": "8.2.*",
+        "symfony/validator": "8.2.*",
+        "symfony/yaml": "8.2.*",
+        "symfonycasts/verify-email-bundle": "^1.19",
+        "twig/extra-bundle": "^3.32",
+        "twig/twig": "^3.32.0"
     },
     "config": {
         "allow-plugins": {
@@ -81,14 +82,14 @@
     "extra": {
         "symfony": {
             "allow-contrib": false,
-            "require": "8.1.*",
+            "require": "8.2.*",
             "docker": true
         }
     },
     "require-dev": {
         "doctrine/doctrine-fixtures-bundle": "^4.3",
         "symfony/maker-bundle": "^1.64",
-        "symfony/stopwatch": "8.1.*",
-        "symfony/web-profiler-bundle": "8.1.*"
+        "symfony/stopwatch": "8.2.*",
+        "symfony/web-profiler-bundle": "8.2.*"
     }
 }

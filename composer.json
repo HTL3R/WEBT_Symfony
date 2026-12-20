@@ -30,8 +30,8 @@
         "symfony/validator": "8.2.*",
         "symfony/yaml": "8.2.*",
         "symfonycasts/verify-email-bundle": "^1.19",
-        "twig/extra-bundle": "^3.31",
-        "twig/twig": "^3.31.1"
+        "twig/extra-bundle": "^3.32",
+        "twig/twig": "^3.32.0"
     },
     "config": {
         "allow-plugins": {
